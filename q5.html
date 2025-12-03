@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<section class="question-card">
+    <h2>5. Which property changes text color in CSS?</h2>
+
+<label class="option"><input type="radio" name="q5" class="correct"><span>color</span></label>
+<label class="option"><input type="radio" name="q5"><span>text-color</span></label>
+<label class="option"><input type="radio" name="q5"><span>font-color</span></label>
+<label class="option"><input type="radio" name="q5"><span>bgcolor</span></label>
+
+<a href="q6.html" class="next-btn" id="nextBtn">Next</a>
+
+   </section>
+   <script>
+    document.getElementById("nextBtn").addEventListener("click", function(event) {
+        let selected = document.querySelector('input[name="q5"]:checked');
+
+        if (!selected) {
+            alert("⚠️ Please select an answer before continuing!");
+            event.preventDefault(); // stops moving to next page
+        }
+    });
+</script>
+</body>
+</html>

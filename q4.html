@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<section class="question-card">
+   <h2>4. Which tag is used to insert an image?</h2>
+
+<label class="option"><input type="radio" name="q4"><span>&lt;picture&gt;</span></label>
+<label class="option"><input type="radio" name="q4" class="correct"><span>&lt;img&gt;</span></label>
+<label class="option"><input type="radio" name="q4"><span>&lt;src&gt;</span></label>
+<label class="option"><input type="radio" name="q4"><span>&lt;image&gt;</span></label>
+
+<a href="q5.html" class="next-btn" id="nextBtn">Next</a>
+   </section>
+   <script>
+    document.getElementById("nextBtn").addEventListener("click", function(event) {
+        let selected = document.querySelector('input[name="q4"]:checked');
+
+        if (!selected) {
+            alert("⚠️ Please select an answer before continuing!");
+            event.preventDefault(); // stops moving to next page
+        }
+    });
+</script>
+   
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<section class="question-card">
+   <h2>9. Which CSS property controls text size?</h2>
+
+<label class="option"><input type="radio" name="q9"><span>text-style</span></label>
+<label class="option"><input type="radio" name="q9" class="correct"><span>font-size</span></label>
+<label class="option"><input type="radio" name="q9"><span>text-size</span></label>
+<label class="option"><input type="radio" name="q9"><span>size</span></label>
+
+<a href="q10.html" class="next-btn" id="nextBtn">Next</a>
+
+
+   </section>
+   <script>
+    document.getElementById("nextBtn").addEventListener("click", function(event) {
+        let selected = document.querySelector('input[name="q9"]:checked');
+
+        if (!selected) {
+            alert("⚠️ Please select an answer before continuing!");
+            event.preventDefault(); // stops moving to next page
+        }
+    });
+</script>
+   
+</body>
+</html>

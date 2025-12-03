@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<section class="question-card">
+   <h2>2. CSS stands for?</h2>
+
+<label class="option"><input type="radio" name="q2"><span>Color Style Sheet</span></label>
+<label class="option"><input type="radio" name="q2" class="correct"><span>Cascading Style Sheets</span></label>
+<label class="option"><input type="radio" name="q2"><span>Creative Style System</span></label>
+<label class="option"><input type="radio" name="q2"><span>Computer Styling System</span></label>
+
+<a href="q3.html" class="next-btn" id="nextBtn">Next</a>
+</section>
+<script>
+    document.getElementById("nextBtn").addEventListener("click", function(event) {
+        let selected = document.querySelector('input[name="q2"]:checked');
+
+        if (!selected) {
+            alert("⚠️ Please select an answer before continuing!");
+            event.preventDefault(); // stops moving to next page
+        }
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    
+    padding: 20px;
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+   
+}
+
+.question-card {
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f2f2f2;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    transform: scale(1.2);
+}
+
+.correct:checked + span {
+    background-color: #b4f7b4;
+    font-weight: bold;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+input[type="radio"]:checked:not(.correct) + span {
+    background-color: #ffb3b3;
+    font-weight: bold;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+.next-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #4A90E2;
+    color: #fff;
+    border-radius: 10px;
+    text-decoration: none;
+    float: right;
+    margin-top: 15px;
+}
+
+.back-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #777;
+    color: #fff;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 15px;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<section class="question-card">
+    <h2>1. What does HTML stand for?</h2>
+
+    <label class="option">
+        <input type="radio" name="q1">
+        <span>Hyperlinks and Text Markup Language</span>
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q1" class="correct">
+        <span>HyperText Markup Language</span>
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q1">
+        <span>Home Tool Markup Language</span>
+    </label>
+
+    <label class="option">
+        <input type="radio" name="q1">
+        <span>Hyper Transfer Machine Language</span>
+    </label>
+
+    <a href="q2.html" class="next-btn" id="nextBtn">Next</a>
+</section>
+
+<script>
+    document.getElementById("nextBtn").addEventListener("click", function(event) {
+        let selected = document.querySelector('input[name="q1"]:checked');
+
+        if (!selected) {
+            alert("⚠️ Please select an answer before continuing!");
+            event.preventDefault(); // stops moving to next page
+        }
+    });
+</script>
+
+</body>
+</html>
